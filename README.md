@@ -1,58 +1,26 @@
-
-<h1 align="center"><b>Hi , I'm Oween Unda </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
-
- <p align="center">
-	 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Oween+unda.;I%E2%80%99m+a+software+engineer.!&font=Fira%20Code&center=true&width=380&height=50&duration=4000&pause=1000" alt="Typing SVG" /></a>
- </p>
-
-
-
-</p>
-
-
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
-
-
-- 🎓 Studies for Software Engineering at [Intitucion Universitaria TdeA](https://educacion.tdea.edu.co/)
-- 🏡Lives in **Medellin-Antioquia**
-- ⚡ **Fun Facts** : 🍕 🏉 🏏 🎥 🚞
-- [Portafolio](https://portafolio.oween.software)
-
-
-## Skills
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,arch,discordjs,express,git,github,js,linux,nestjs,nodejs,postgres,prisma,ts&perline=8)](https://skillicons.dev)
-<br><br>
-
-
-
-### ⚙️ &nbsp;GitHub Analytics
+<img src="./assets/ola.svg" width="100%" alt="La Gran Ola de Kanagawa de Hokusai, tramada en puntos braille, junto al nombre オーウェン (Oween) escrito en vertical. Oween Unda, software engineer en Medellín, Colombia.">
 
 <p align="center">
-<a href="https://github.com/AVS1508">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=owenunda&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=owenunda&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <a href="https://portafolio.oween.software">portafolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/oweenunda/">linkedin</a>
 </p>
 
-<br><br>
+### 自己紹介 · sobre mí
 
+<img src="./assets/terminal.svg" width="100%" alt="Una terminal que muestra oween.ts: Oween, software engineer en Medellín, Colombia. Stack: TypeScript, Node, NestJS, React, PostgreSQL y Claude. Nube: AWS, Azure y GCP. Usa Arch Linux y funciona con Monster.">
 
-<p align = "center">
-	<a href="https://github.com/piyushsuthar/github-readme-quotes"> <img alt = "Quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark">
+### 道具 · herramientas
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,react,postgres,aws,azure,gcp,discordjs,git,github,linux,arch&perline=8" alt="TypeScript, JavaScript, Node.js, NestJS, Express, React, PostgreSQL, AWS, Azure, GCP, discord.js, Git, GitHub, Linux, Arch"></a>
 </p>
 
+### 統計 · métricas
 
+<img src="./assets/metricas.svg" width="100%" alt="Métricas de GitHub de owenunda: contribuciones, rachas, estrellas, calendario del último año y lenguajes más usados.">
 
-<br>
-
-## Connect with me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/oweenunda/" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="oweenunda" height="30" width="40" /></a>
-	<br>
-  <a href="https://www.instagram.com/oweenunda_/" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-      alt="oweenunda_" height="30" width="40" 
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/owenunda/owenunda/output/snake.svg" alt="Una serpiente que se come el gráfico de contribuciones de owenunda">
 </p>
+
+<p align="center"><sub>todo esto es texto: la ola, la terminal y las métricas las generan los scripts de <a href="./scripts">scripts/</a>, y las métricas se actualizan solas cada día</sub></p>
