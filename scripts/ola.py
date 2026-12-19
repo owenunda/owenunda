@@ -110,13 +110,13 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",
 .jps{{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","MS Gothic",sans-serif;font-size:13px;fill:{DIM};text-anchor:middle}}
 .cap{{font-size:12px;fill:{DIM}}}.me{{font-size:12px}}
 .mark{{fill:{DIM};font-size:12px}}
-.reveal{{animation:r 2.4s steps({ROWS},end) both}}
-@keyframes r{{from{{transform:scaleY(0)}}to{{transform:scaleY(1)}}}}
+.curtain{{animation:r 2.4s steps({ROWS},end) both}}
+@keyframes r{{from{{transform:translateY(0)}}to{{transform:translateY({ART_H:.0f}px)}}}}
 .scan{{animation:s 7s linear infinite}}
 @keyframes s{{0%{{transform:translateY(0)}}100%{{transform:translateY({ART_H + 24:.0f}px)}}}}
 .blink{{animation:b 1.1s steps(2,start) infinite}}
 @keyframes b{{to{{visibility:hidden}}}}
-@media (prefers-reduced-motion:reduce){{.reveal,.scan,.blink{{animation:none}}}}
+@media (prefers-reduced-motion:reduce){{.curtain,.scan,.blink{{animation:none}}.curtain{{display:none}}}}
 </style>
 <rect width="{W}" height="{H}" rx="12" fill="{PAPER}"/>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="none" stroke="{EDGE}"/>
@@ -131,9 +131,10 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",
 
 <clipPath id="art"><rect x="{ART_X}" y="{ART_Y}" width="{ART_W:.0f}" height="{ART_H:.0f}"/></clipPath>
 <g clip-path="url(#art)">
-<g class="art reveal" style="transform-origin:{ART_X}px {ART_Y}px">
+<g class="art">
 {chr(10).join(art)}
 </g>
+<rect class="curtain" x="{ART_X}" y="{ART_Y}" width="{ART_W:.0f}" height="{ART_H:.0f}" fill="{PAPER}"/>
 <rect class="scan" x="{ART_X}" y="{ART_Y - 24}" width="{ART_W:.0f}" height="24" fill="url(#glow)"/>
 </g>
 <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">

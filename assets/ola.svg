@@ -7,13 +7,13 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","
 .jps{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","MS Gothic",sans-serif;font-size:13px;fill:#8a857b;text-anchor:middle}
 .cap{font-size:12px;fill:#8a857b}.me{font-size:12px}
 .mark{fill:#8a857b;font-size:12px}
-.reveal{animation:r 2.4s steps(48,end) both}
-@keyframes r{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.curtain{animation:r 2.4s steps(48,end) both}
+@keyframes r{from{transform:translateY(0)}to{transform:translateY(384px)}}
 .scan{animation:s 7s linear infinite}
 @keyframes s{0%{transform:translateY(0)}100%{transform:translateY(408px)}}
 .blink{animation:b 1.1s steps(2,start) infinite}
 @keyframes b{to{visibility:hidden}}
-@media (prefers-reduced-motion:reduce){.reveal,.scan,.blink{animation:none}}
+@media (prefers-reduced-motion:reduce){.curtain,.scan,.blink{animation:none}.curtain{display:none}}
 </style>
 <rect width="860" height="520" rx="12" fill="#0a0a0b"/>
 <rect x="0.5" y="0.5" width="859" height="519" rx="12" fill="none" stroke="#2a2a2c"/>
@@ -37,7 +37,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","
 
 <clipPath id="art"><rect x="118" y="34" width="670" height="384"/></clipPath>
 <g clip-path="url(#art)">
-<g class="art reveal" style="transform-origin:118px 34px">
+<g class="art">
 <text x="118" y="40.5" textLength="670" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
 <text x="118" y="48.5" textLength="670" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
 <text x="118" y="56.5" textLength="670" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⢀⠠⡠⢀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
@@ -87,6 +87,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","
 <text x="118" y="408.5" textLength="670" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠄⠂⢨⠀⠒⠠⠰⠄⠶⠀⡀⠝⠀⠉⡀⠀⡎⠒⠠⠂⠐⢀⠀⡅⠨⢀⠊⠈⠠⢊⡆⠠⡢⡑⢧⠀⠘⠢⡄⢐⡔⠀⠉⢔⣛⢣⠀⠘⡀⠇⠀⠀⢷⣩⡓⡐⡀⠑⠢⣀⠀⠁⠄⠄⠀⠂⢂⢀⠀⠀⠀⠀⢀⠀⡀⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⠀⢀⢀⡉⠴⠐⠉⠕⠐⠒⠀⠌⠀⠀⠢⠂⠠⠀⠄⢀⢀⠀⠉⠁⢊⡩⠉⠀⠂⠉⠉⠀⢀⣀⣄⢀⣀⢀⠀⡀⠈⠉⠐</text>
 <text x="118" y="416.5" textLength="670" lengthAdjust="spacingAndGlyphs">⠀⡈⠀⡂⠐⠀⡃⢈⠐⠄⠀⢍⠂⠀⢸⠀⢁⠀⠀⡃⢀⠘⠄⠈⠠⢨⠁⡀⠢⠐⠀⠐⡋⣀⡄⠊⠥⢅⣐⠄⡀⢉⡁⠈⠆⡴⢦⢑⡀⡐⠀⠘⢄⠀⠂⠸⠀⢡⠁⡁⡐⠠⡀⠙⠢⢄⣁⠁⠂⠄⠄⠂⠂⠄⠄⢄⢀⠠⠀⠐⠈⠀⠀⠈⠀⡀⣀⣀⠤⠄⠒⠋⠁⠀⣀⠀⠀⠀⠘⠦⣄⣀⣈⣈⣀⣀⣄⣀⣠⣄⠤⠤⣔⣒⡊⡭⡦⣆⠽⠼⡵⠝⠽⢝⣕⢮⡳⡱⣓⠝⡜⠒⠫⡳</text>
 </g>
+<rect class="curtain" x="118" y="34" width="670" height="384" fill="#0a0a0b"/>
 <rect class="scan" x="118" y="10" width="670" height="24" fill="url(#glow)"/>
 </g>
 <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
