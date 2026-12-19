@@ -141,6 +141,10 @@ def fmt(n):
     return f"{n:,}".replace(",", ".")
 
 
+def dias(n):
+    return f"{n} día" if n == 1 else f"{n} días"
+
+
 # cabecera
 y = 46
 text(X0, y, f"{USER}  ·  github  ·  actualizado {today:%Y-%m-%d}", 11, DIM)
@@ -148,8 +152,8 @@ text(X0, y, f"{USER}  ·  github  ·  actualizado {today:%Y-%m-%d}", 11, DIM)
 # cifras: 4 columnas x 2 filas
 cells = [
     ("貢献", "contribuciones", fmt(total), f"desde {created:%Y}"),
-    ("連続", "racha más larga", f"{longest} días", f"hasta {longest_end:%d/%m/%y}" if longest_end else ""),
-    ("今日", "racha actual", f"{current} días", "sigue así" if current else "hoy se empieza"),
+    ("連続", "racha más larga", dias(longest), f"hasta {longest_end:%d/%m/%y}" if longest_end else ""),
+    ("今日", "racha actual", dias(current), "sigue así" if current else "hoy se empieza"),
     ("星", "estrellas", fmt(stars), f"{profile['repositories']['totalCount']} repos públicos"),
     ("年", "último año", fmt(year_total), "contribuciones"),
     ("記録", "commits", fmt(last["totalCommitContributions"]), "último año"),
@@ -222,7 +226,7 @@ for i, ch in enumerate("・データ"):
                     f'fill="{DIM}" text-anchor="middle">{ch}</text>')
 vertical.append(f'<text x="{vx - 4}" y="{H - 30}" font-family=\'{MONO}\' font-size="12" fill="{DIM}">+</text>')
 
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Métricas de GitHub de {USER}: {fmt(total)} contribuciones desde {created:%Y}, racha más larga de {longest} días, racha actual de {current} días, {fmt(stars)} estrellas. Lenguaje principal: {top_langs[0][0] if top_langs else 'ninguno'}.">
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Métricas de GitHub de {USER}: {fmt(total)} contribuciones desde {created:%Y}, racha más larga de {dias(longest)}, racha actual de {dias(current)}, {fmt(stars)} estrellas. Lenguaje principal: {top_langs[0][0] if top_langs else 'ninguno'}.">
 <title>Métricas de {USER}</title>
 <style>
 .w{{animation:f .5s ease-out both}}
